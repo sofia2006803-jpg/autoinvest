@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"autoinvest","version":"1.0","name":"AutoInvest","environment":"client",
+"entrypoints":{"client":["autoinvest.AutoInvest"]},
+"depends":{"minecraft":"1.21.11","fabric-api":"*"}}

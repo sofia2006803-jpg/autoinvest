@@ -55,9 +55,8 @@ public class AutoInvest implements ClientModInitializer {
         if (balanceAtSend >= 0) {
             if (balance <= balanceAtSend - amount / 2) {
                 balanceAtSend = -1; // деньги списались
-            } else if (++waitTicks > 20 * 30) {
-                reset();
-                client.player.sendMessage(Text.literal("AutoInvest: деньги не списались, выключаюсь"), false);
+            } else if (++waitTicks > 20 * 60) {
+                balanceAtSend = -1; // пробуем ещё раз
             }
             return;
         }
